@@ -4,9 +4,39 @@
 
 An order-level analysis of shipping-schedule adherence, delivery overruns, and fulfillment performance across shipping modes, regions, product categories, and time.
 
-## Business Question
+## Business Problem
 
-How does shipping-schedule adherence vary over time and across shipping modes, geographic regions, and product categories? How frequently do orders exceed their scheduled shipping durations, how severe are the overruns, and how do recorded order-item values compare between orders that exceed their schedules and those that do not?
+A large e-commerce retailer processes customer orders across multiple shipping
+services, geographic regions, and product categories. Its operations team wants
+to understand whether orders are meeting their scheduled shipping timelines and
+where fulfillment performance needs closer attention.
+
+Inconsistent schedule adherence can make it difficult for the business to
+monitor operational performance, identify segments with recurring delays, and
+prioritise areas for further investigation. The operations team needs a
+data-driven view of shipping performance to distinguish between widespread
+schedule misses, high-volume problem areas, and segments experiencing more
+severe overruns.
+
+The analysis focuses on five key questions:
+
+1. How frequently do orders exceed their scheduled shipping durations?
+2. How does schedule adherence vary across shipping modes and geographic
+   regions?
+3. Which regions and product categories contribute the highest number of
+   schedule-miss orders, and how do their rates compare?
+4. How severe are the shipping overruns, and which shipping modes experience
+   the longest average delays?
+5. How do recorded order-item values compare between orders that exceed their
+   scheduled durations and those that remain within schedule?
+
+The objective is to identify operational performance patterns, highlight
+segments requiring investigation, and provide evidence-based recommendations
+for improving fulfillment monitoring and shipping-schedule adherence.
+
+The analysis evaluates historical order and shipping records. It identifies
+performance patterns and potential investigation priorities rather than
+establishing the operational causes of shipping delays.
 
 ## Executive Answer
 
